@@ -159,12 +159,6 @@ Ahora tengo 34 años experiencia y ganas, muchas ganas de aprender y formarme.Ca
   <tr><td colspan="3"><br /></td></tr>
   <tr>
     <td align="center" width="33%" height="280" valign="top">
-      <img src="Images/formulario.png" width="200" height="120" alt="Captura del formulario de inicio de sesión" />
-      <h3>Formulario</h3>
-      <p>Formulario web con estructura y estilos HTML.</p>
-      <a href="https://github.com/marianmmr8/FORMULARIO"><strong>Ver proyecto →</strong></a>
-    </td>
-    <td align="center" width="33%" height="280" valign="top">
       <img src="https://raw.githubusercontent.com/marianmmr8/galletagame/main/img/Captura%20de%20pantalla%202026-10-13%20175802.png" width="200" height="120" alt="Captura del juego de galletas" />
       <h3>Juego de galletas</h3>
       <p>Juego interactivo desarrollado con JavaScript.</p>
