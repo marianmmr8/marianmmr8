@@ -64,7 +64,7 @@ Hola, soy María de los Ángeles pero desde pequeña me llaman Marian, soy estud
 
 Fuí mamá muy joven y por circustancias de la vida no pude seguir con mis estudios ni retomarlos a corto plazo, catorce años despues de esto, con idas y venidas siempre buscando una mejor situación laboral y conciliación, decidí pensar en mí y empezar con una nueva etapa laboral.
 
-Ahora tengo 34 años , experiencia y ganas muchas ganas de aprender y formarme cada día que pasa estoy más contenta de aprender para poder dedicarme a lo que realmente me apasiona que es el mundo tecnológico.
+Ahora tengo 34 años experiencia y ganas, muchas ganas de aprender y formarme.Cada día que pasa estoy más contenta de este cambio, poder aprender y formarme para dedicarme a lo que realmente me apasiona, que es el mundo tecnológico.
 
 🔭 Tiempo atrás compaginaba estudios con trabajo, pero me dí cuenta que si quería realmente cambiar tenía que dedicarle todo el tiempo posible al aprendizaje y sobre todo cortar esa relación laboral que no me aporta nada.
 
