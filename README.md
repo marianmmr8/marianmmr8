@@ -144,10 +144,10 @@ Ahora tengo 34 años , experiencia y ganas muchas ganas de aprender y formarme c
       <a href="https://github.com/marianmmr8/Clubdemontana"><strong>Ver proyecto →</strong></a>
     </td>
     <td align="center" width="33%" height="280" valign="top">
-      <img src="https://raw.githubusercontent.com/marianmmr8/miprimeritaweb-main/main/Captura%20de%20pantalla%202026-10-13%20185954.png" width="200" height="120" alt="Captura de Mi primera web" />
-      <h3>Mi primera web</h3>
-      <p>Primer proyecto web y primer paso en desarrollo.</p>
-      <a href="https://github.com/marianmmr8/miprimeritaweb-main"><strong>Ver proyecto →</strong></a>
+      <img src="Images/xylos.png" width="200" height="120" alt="Sede de XYLOS, proyecto de fabricación con PLA y robótica" />
+      <h3>XYLOS</h3>
+      <p>Web corporativa y catálogo de productos de PLA y robótica.</p>
+      <a href="https://github.com/marianmmr8/xylos"><strong>Ver proyecto →</strong></a>
     </td>
     <td align="center" width="33%" height="280" valign="top">
       <img src="https://raw.githubusercontent.com/marianmmr8/github.com-marianmmr8-Portfolio-cv-Marian/main/Captura%20de%20pantalla%202026-10-13%20173208.png" width="200" height="120" alt="Captura del portfolio personal" />
@@ -180,10 +180,10 @@ Ahora tengo 34 años , experiencia y ganas muchas ganas de aprender y formarme c
   <tr><td colspan="3"><br /></td></tr>
   <tr>
     <td align="center" width="33%" height="280" valign="top">
-      <img src="Images/lista-de-canciones.png" width="200" height="120" alt="Captura de la lista de canciones" />
-      <h3>Lista de canciones</h3>
-      <p>Aplicación web para gestionar canciones.</p>
-      <a href="https://github.com/marianmmr8/lista-de-canciones"><strong>Ver proyecto →</strong></a>
+      <img src="Images/aneca-evo.png" width="200" height="120" alt="Portada de Aneca Evo, centro holístico y tienda natural" />
+      <h3>Aneca Evo</h3>
+      <p>Aplicación web para un centro holístico, reservas de terapias y tienda natural.</p>
+      <a href="https://github.com/marianmmr8/AnecaEvo"><strong>Ver proyecto →</strong></a>
     </td>
     <td align="center" width="33%" height="280" valign="top">
       <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" width="200" height="120" alt="Imagen principal del proyecto Amas de casa" />
